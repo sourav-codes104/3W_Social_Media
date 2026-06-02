@@ -1,0 +1,50 @@
+C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:3381
+    this.$__.validationError = new ValidationError(this);
+                               ^
+
+ValidationError: Post validation failed: comments.0._id: Cast to ObjectId failed for value "comment_mpw87ugl_yb2s8d9" (type string) at path "_id" because of "BSONError"
+    at Document.invalidate (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at Subdocument.invalidate (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\subdocument.js:257:12)
+    at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1498:12)
+    at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1150:16)
+    at EmbeddedDocument.Document (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:180:12)
+    at EmbeddedDocument.Subdocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\subdocument.js:48:12)
+    at EmbeddedDocument.ArraySubdocument [as constructor] (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\arraySubdocument.js:44:15)
+    at new EmbeddedDocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schema\documentArray.js:150:17)
+    at Proxy._cast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\documentArray\methods\index.js:109:17)
+    at Proxy._mapCast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\array\methods\index.js:301:17) {
+  errors: {
+    'comments.0._id': CastError: Cast to ObjectId failed for value "comment_mpw87ugl_yb2s8d9" (type string) at path "_id" because of "BSONError"
+        at SchemaObjectId.cast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+        at SchemaType.applySetters (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+        at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1456:22)
+        at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1150:16)
+        at EmbeddedDocument.Document (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:180:12)
+        at EmbeddedDocument.Subdocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\subdocument.js:48:12)
+        at EmbeddedDocument.ArraySubdocument [as constructor] (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\arraySubdocument.js:44:15)
+        at new EmbeddedDocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schema\documentArray.js:150:17)
+        at Proxy._cast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\documentArray\methods\index.js:109:17)
+        at Proxy._mapCast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\array\methods\index.js:301:17) {
+      stringValue: '"comment_mpw87ugl_yb2s8d9"',
+      messageFormat: undefined,
+      kind: 'ObjectId',
+      value: 'comment_mpw87ugl_yb2s8d9',
+      path: '_id',
+      reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+          at new ObjectId (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\bson\lib\bson.cjs:2538:23)
+          at castObjectId (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\cast\objectid.js:25:12)
+          at SchemaObjectId.cast (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schema\objectId.js:251:12)
+          at SchemaType.applySetters (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+          at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1456:22)
+          at EmbeddedDocument.$set (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:1150:16)
+          at EmbeddedDocument.Document (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\document.js:180:12)
+          at EmbeddedDocument.Subdocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\subdocument.js:48:12)
+          at EmbeddedDocument.ArraySubdocument [as constructor] (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\types\arraySubdocument.js:44:15)
+          at new EmbeddedDocument (C:\Users\soura\OneDrive\Documents\3W Assignment\backend\node_modules\mongoose\lib\schema\documentArray.js:150:17),
+      valueType: 'string'
+    }
+  },
+  _message: 'Post validation failed'
+}
+
+Node.js v24.16.0
